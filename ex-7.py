@@ -1,6 +1,14 @@
-from transformers import pipeline
-
-classifier = pipeline("sentiment-analysis")
-
-result = classifier("I love Artificial Intelligence!")
-print(result)
+Python 3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license()" for more information.
+>>> from transformers import pipeline
+... 
+... # 1. Load a pre-trained sentiment model
+... sentiment_analyzer = pipeline("sentiment-analysis")
+... 
+... # 2. Run it
+... results = sentiment_analyzer([
+...     "I love using Hugging Face models!",
+...     "This code is confusing and broken.",
+...     "It’s okay, nothing special."
+... ])
+... 
