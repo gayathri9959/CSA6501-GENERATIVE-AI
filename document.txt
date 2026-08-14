@@ -1,0 +1,5 @@
+Python is a high-level programming language.
+Python supports object-oriented programming.
+Python provides lists, tuples and dictionaries.
+Python is widely used in data science and artificial intelligence.
+Python functions are reusable blocks of code.
